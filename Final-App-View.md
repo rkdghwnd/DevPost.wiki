@@ -9,29 +9,17 @@
 </details>
 
 <details>
-<summary> <h3> 자유 게시글 작성 </h3> </summary>
-
-
+<summary> <h3> 자유 게시글 추가, 수정, 삭제 </h3> </summary>
 </details>
 
 <details>
-<summary> <h3> 자유 게시글 본문 </h3> </summary>
-</details>
-
-<details>
-<summary> <h3> 자유 게시글 수정 </h3> </summary>
-</details>
-
-<details>
-<summary> <h3> 자유 게시글 삭제 </h3> </summary>
-</details>
-
-<details>
-<summary> <h3> 게시글 댓글 </h3> </summary>
+<summary> <h3> 댓글 추가, 수정, 삭제</h3> </summary>
 </details>
 
 <details>
 <summary> <h3> 좋아요, 북마크, 댓글 모달 </h3> </summary>
+
+![like_bookmark_comment](https://user-images.githubusercontent.com/13508988/232471632-52637d0b-5a4e-44fb-a59b-c64866d8dace.gif)
 </details>
 
 <details>
