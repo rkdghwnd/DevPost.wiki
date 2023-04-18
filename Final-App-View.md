@@ -63,10 +63,17 @@
 
 <details>
 <summary> <h3> 마이페이지 </h3> </summary>
+
+![mypage](https://user-images.githubusercontent.com/13508988/232863387-e1e38c41-93c9-4da9-80fe-40d8dae21be7.gif)
+
 </details>
 
 <details>
 <summary> <h3> 마이페이지 수정 </h3> </summary>
+
+![mypage_edit](https://user-images.githubusercontent.com/13508988/232867861-e3a7c1bf-42e8-4a3b-aaeb-893bff90dc8e.gif)
+![remove_account](https://user-images.githubusercontent.com/13508988/232867952-d0b01c8b-ac84-41f3-a855-971028077c9a.gif)
+
 </details>
 
 
