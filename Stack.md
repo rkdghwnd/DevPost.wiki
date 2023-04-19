@@ -1,1 +1,14 @@
- d
+# front-end
+- React.js
+- React-Redux
+- Redux-saga
+- Next.js
+- Styled-Component
+# back-end
+- Node.js
+- Express
+- Passport.js
+- Sequelize
+- multer
+- bcrypt
+- puppeteer
