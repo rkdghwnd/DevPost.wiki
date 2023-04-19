@@ -80,6 +80,7 @@
 <details>
 <summary> <h3> 공유 </h3> </summary>
 
+![share](https://user-images.githubusercontent.com/13508988/232939301-7aa2ce51-d95f-4f12-8325-ff1aedfb88cb.gif)
 
 
 </details>
