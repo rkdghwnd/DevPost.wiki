@@ -43,7 +43,8 @@
 <details>
 <summary> <h3> 검색 </h3> </summary>
 
-![search](https://user-images.githubusercontent.com/13508988/232861682-6b46e70b-91af-440a-874b-c180584705c6.gif)
+![search](https://user-images.githubusercontent.com/13508988/232937814-1eb7fc5e-24a5-44f8-99a6-7ca42464f890.gif)
+
 
 </details>
 
