@@ -85,4 +85,12 @@
 
 </details>
 
+<details>
+<summary> <h3> 게시글 필터 </h3> </summary>
+
+![filter](https://github.com/rkdghwnd/DevPost/assets/13508988/d4c4a194-ccd9-493b-b65b-687afdddcf10)
+
+
+</details>
+
 
