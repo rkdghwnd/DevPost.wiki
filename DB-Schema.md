@@ -1,6 +1,6 @@
 # backend db schema
 https://dbdiagram.io/d/643cf89c6b31947051b498e9
-![devpost_back_db_schema](https://user-images.githubusercontent.com/13508988/232442080-ff4e2deb-57f1-44aa-a4ad-0fd09a825167.PNG)
+![image](https://github.com/rkdghwnd/DevPost/assets/13508988/019d7e92-93a6-454a-8835-df4eb4358c41)
 
 # crawler db schema
 https://dbdiagram.io/d/643d057b6b31947051b58288
