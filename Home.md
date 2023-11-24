@@ -25,14 +25,7 @@ DevPost는 개발자들에게 개발 관련 컨텐츠를 제공하기 위한 플
 - puppeteer.js
 
 # Run
-<pre><code>// front
-package.json의 dependencies 중 react-virtualized 삭제 후 
-npm install
-npm install react-virtualized --legacy-peer-deps
-
-npm run dev
-
-// back, crawler
+<pre><code>
 npm install
 
 npm run dev
